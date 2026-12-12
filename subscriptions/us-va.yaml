@@ -35,7 +35,7 @@ proxies:
 - name: '[v3] US-VA-001-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
-  port: 11670
+  port: 13302
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -59,7 +59,7 @@ proxies:
 - name: '[v3] US-VA-004-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
-  port: 33292
+  port: 32224
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -67,7 +67,7 @@ proxies:
 - name: '[v3] US-VA-005-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
-  port: 39362
+  port: 33292
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -115,7 +115,7 @@ proxies:
 - name: '[v3] US-VA-011-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
-  port: 20454
+  port: 20312
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -123,7 +123,7 @@ proxies:
 - name: '[v3] US-VA-012-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
-  port: 33150
+  port: 20454
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -131,7 +131,7 @@ proxies:
 - name: '[v3] US-VA-013-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
-  port: 35856
+  port: 33150
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -139,7 +139,7 @@ proxies:
 - name: '[v3] US-VA-014-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
-  port: 41238
+  port: 35856
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -147,23 +147,23 @@ proxies:
 - name: '[v3] US-VA-015-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
+  port: 36953
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-016-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 41238
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-017-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
   port: 58274
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-016-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 30746
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-017-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 38744
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -171,7 +171,7 @@ proxies:
 - name: '[v3] US-VA-018-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 40866
+  port: 20878
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -179,7 +179,7 @@ proxies:
 - name: '[v3] US-VA-019-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 42546
+  port: 25458
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -187,7 +187,7 @@ proxies:
 - name: '[v3] US-VA-020-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 56458
+  port: 30746
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -195,7 +195,7 @@ proxies:
 - name: '[v3] US-VA-021-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 58069
+  port: 40866
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -203,276 +203,12 @@ proxies:
 - name: '[v3] US-VA-022-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 58916
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-023-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 14273
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-024-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 14386
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-025-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 17452
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-026-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 28380
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-027-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 34884
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-028-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 53914
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-029-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 59163
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-030-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 16930
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-031-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 23361
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-032-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 24662
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-033-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 28886
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-034-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 40442
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-035-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 43793
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-036-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 45680
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-037-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 11670
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-038-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 13302
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-039-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 26114
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-040-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 32034
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-041-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 39362
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-042-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 45450
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-043-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 48218
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-044-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 12382
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-045-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 15884
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-046-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 17444
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-047-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 20312
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-048-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 20454
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-049-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 33150
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-050-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 35856
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-051-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 41238
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-052-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 20878
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-053-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 25458
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-054-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 30746
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-055-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
   port: 42546
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-056-trout-east-5-us-nexorcdn-com'
+- name: '[v3] US-VA-023-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
   port: 56458
@@ -480,311 +216,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-057-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 58778
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-058-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 58916
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-059-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 14273
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-060-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 14386
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-061-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 28380
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-062-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 34884
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-063-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 36426
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-064-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 59163
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-065-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 59380
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-066-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 16930
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-067-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 24662
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-068-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 40442
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-069-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 43793
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-070-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 45680
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-071-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 50991
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-072-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 57928
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-073-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 26114
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-074-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 32224
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-075-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 33292
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-076-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 39362
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-077-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 45450
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-078-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 47892
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-079-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 48218
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-080-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 12382
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-081-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 15884
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-082-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 17444
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-083-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 20312
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-084-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 20454
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-085-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 33150
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-086-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 35856
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-087-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 41238
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-088-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 58274
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-089-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 20878
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-090-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 25458
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-091-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 30746
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-092-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 40866
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-093-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 42546
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-094-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 56458
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-095-trout-east-5-us-nexorcdn-com'
+- name: '[v3] US-VA-024-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
   port: 58069
@@ -792,7 +224,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-096-trout-east-5-us-nexorcdn-com'
+- name: '[v3] US-VA-025-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
   port: 58778
@@ -800,7 +232,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-097-trout-east-5-us-nexorcdn-com'
+- name: '[v3] US-VA-026-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
   port: 58916
@@ -808,7 +240,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-098-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-027-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
   port: 14273
@@ -816,7 +248,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-099-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-028-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
   port: 14386
@@ -824,7 +256,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-100-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-029-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
   port: 17452
@@ -832,15 +264,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-101-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 24006
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-102-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-030-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
   port: 28380
@@ -848,279 +272,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-103-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 36426
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-104-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 53914
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-105-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 59163
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-106-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 16930
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-107-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 23361
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-108-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 24662
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-109-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 28886
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-110-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 40442
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-111-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 57928
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-112-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 11670
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-113-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 13302
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-114-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 26114
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-115-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 32034
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-116-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 32224
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-117-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 33292
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-118-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 45450
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-119-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 47892
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-120-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 48218
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-121-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 12382
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-122-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 17444
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-123-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 20312
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-124-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 20454
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-125-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 35856
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-126-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 20878
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-127-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 25458
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-128-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 30746
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-129-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 38744
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-130-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 40866
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-131-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 42546
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-132-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 56458
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-133-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 14386
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-134-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 17452
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-135-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 24006
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-136-trout-east-6-us-nexorcdn-com'
-  type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 28380
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-137-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-031-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
   port: 34884
@@ -1128,7 +280,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-138-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-032-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
   port: 36426
@@ -1136,7 +288,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-139-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-033-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
   port: 53914
@@ -1144,15 +296,15 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-140-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-034-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
-  port: 59380
+  port: 59163
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-141-trout-east-7-us-nexorcdn-com'
+- name: '[v3] US-VA-035-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
   port: 16930
@@ -1160,7 +312,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-142-trout-east-7-us-nexorcdn-com'
+- name: '[v3] US-VA-036-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
   port: 23361
@@ -1168,31 +320,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-143-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 24112
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-144-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 24662
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-145-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 28886
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-146-trout-east-7-us-nexorcdn-com'
+- name: '[v3] US-VA-037-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
   port: 40442
@@ -1200,7 +328,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-147-trout-east-7-us-nexorcdn-com'
+- name: '[v3] US-VA-038-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
   port: 43793
@@ -1208,7 +336,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-148-trout-east-7-us-nexorcdn-com'
+- name: '[v3] US-VA-039-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
   port: 45680
@@ -1216,7 +344,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-149-trout-east-7-us-nexorcdn-com'
+- name: '[v3] US-VA-040-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
   port: 50991
@@ -1224,15 +352,15 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-150-mackerel-7-us-nexorcdn-com'
+- name: '[v3] US-VA-041-trout-east-7-us-nexorcdn-com'
   type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 11670
+  server: trout-east-7-us.nexorcdn.com
+  port: 57928
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-151-mackerel-7-us-nexorcdn-com'
+- name: '[v3] US-VA-042-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
   port: 13302
@@ -1240,7 +368,15 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-152-mackerel-7-us-nexorcdn-com'
+- name: '[v3] US-VA-043-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 26114
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-044-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
   port: 32034
@@ -1248,15 +384,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-153-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 32224
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-154-mackerel-7-us-nexorcdn-com'
+- name: '[v3] US-VA-045-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
   port: 33292
@@ -1264,7 +392,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-155-mackerel-7-us-nexorcdn-com'
+- name: '[v3] US-VA-046-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
   port: 39362
@@ -1272,15 +400,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-156-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 45450
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-157-mackerel-7-us-nexorcdn-com'
+- name: '[v3] US-VA-047-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
   port: 47892
@@ -1288,7 +408,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-158-mackerel-7-us-nexorcdn-com'
+- name: '[v3] US-VA-048-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
   port: 48218
@@ -1296,15 +416,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-159-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 12382
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-160-prime-us-nexorcdn-com'
+- name: '[v3] US-VA-049-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
   port: 15884
@@ -1312,7 +424,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-161-prime-us-nexorcdn-com'
+- name: '[v3] US-VA-050-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
   port: 17444
@@ -1320,7 +432,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-162-prime-us-nexorcdn-com'
+- name: '[v3] US-VA-051-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
   port: 20312
@@ -1328,7 +440,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-163-prime-us-nexorcdn-com'
+- name: '[v3] US-VA-052-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
   port: 20454
@@ -1336,10 +448,898 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-164-prime-us-nexorcdn-com'
+- name: '[v3] US-VA-053-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
   port: 33150
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-054-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 35856
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-055-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 41238
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-056-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 58274
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-057-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 20878
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-058-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 25458
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-059-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 30746
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-060-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 38744
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-061-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 40866
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-062-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 42546
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-063-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 56458
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-064-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 58069
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-065-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 58778
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-066-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 58916
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-067-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 14273
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-068-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 17452
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-069-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 28380
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-070-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 34884
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-071-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 36426
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-072-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 53914
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-073-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 59380
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-074-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 16930
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-075-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 24112
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-076-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 24662
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-077-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 40442
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-078-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 43793
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-079-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 45680
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-080-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 50991
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-081-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 13302
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-082-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 26114
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-083-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 32034
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-084-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 32224
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-085-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 33292
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-086-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 39362
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-087-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 45450
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-088-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 47892
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-089-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 12382
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-090-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 15884
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-091-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 17444
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-092-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 20312
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-093-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 33150
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-094-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 58274
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-095-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 20878
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-096-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 25458
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-097-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 38744
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-098-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 40866
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-099-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 42546
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-100-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 56458
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-101-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 58778
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-102-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 58916
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-103-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 14273
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-104-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 14386
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-105-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 17452
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-106-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 24006
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-107-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 34884
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-108-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 36426
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-109-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 59163
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-110-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 16930
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-111-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 23361
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-112-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 24112
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-113-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 28886
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-114-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 40442
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-115-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 43793
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-116-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 50991
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-117-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 57928
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-118-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 11670
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-119-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 13302
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-120-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 26114
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-121-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 32224
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-122-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 39362
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-123-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 45450
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-124-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 47892
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-125-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 48218
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-126-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 12382
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-127-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 15884
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-128-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 17444
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-129-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 20454
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-130-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 33150
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-131-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 36953
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-132-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 41238
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-133-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 58274
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-134-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 20878
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-135-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 25458
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-136-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 38744
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-137-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 58069
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-138-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 58778
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-139-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 58916
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-140-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 14273
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-141-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 14386
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-142-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 17452
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-143-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 28380
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-144-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 34884
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-145-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 36426
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-146-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 53914
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-147-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 59163
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-148-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 59380
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-149-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 16930
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-150-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 23361
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-151-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 24112
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-152-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 24662
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-153-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 45680
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-154-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 50991
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-155-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 57928
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-156-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 11670
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-157-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 13302
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-158-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 26114
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-159-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 33292
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-160-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 39362
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-161-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 47892
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-162-mackerel-7-us-nexorcdn-com'
+  type: http
+  server: mackerel-7-us.nexorcdn.com
+  port: 48218
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-163-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 35856
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-164-prime-us-nexorcdn-com'
+  type: http
+  server: prime-us.nexorcdn.com
+  port: 36953
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1363,7 +1363,7 @@ proxies:
 - name: '[v3] US-VA-167-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 20878
+  port: 30746
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1371,7 +1371,7 @@ proxies:
 - name: '[v3] US-VA-168-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 30746
+  port: 38744
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1379,7 +1379,7 @@ proxies:
 - name: '[v3] US-VA-169-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 38744
+  port: 40866
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1387,31 +1387,31 @@ proxies:
 - name: '[v3] US-VA-170-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 40866
+  port: 42546
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-171-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-171-trout-east-5-us-nexorcdn-com'
   type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 14273
+  server: trout-east-5-us.nexorcdn.com
+  port: 56458
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-172-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-172-trout-east-5-us-nexorcdn-com'
   type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 17452
+  server: trout-east-5-us.nexorcdn.com
+  port: 58778
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-173-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-173-trout-east-5-us-nexorcdn-com'
   type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 24006
+  server: trout-east-5-us.nexorcdn.com
+  port: 58916
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1419,7 +1419,7 @@ proxies:
 - name: '[v3] US-VA-174-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
-  port: 28380
+  port: 14273
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1427,7 +1427,7 @@ proxies:
 - name: '[v3] US-VA-175-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
-  port: 36426
+  port: 14386
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1435,7 +1435,7 @@ proxies:
 - name: '[v3] US-VA-176-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
-  port: 53914
+  port: 24006
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1443,39 +1443,39 @@ proxies:
 - name: '[v3] US-VA-177-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
+  port: 28380
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-178-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 36426
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-179-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 53914
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-180-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
   port: 59163
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-178-trout-east-7-us-nexorcdn-com'
+- name: '[v3] US-VA-181-trout-east-6-us-nexorcdn-com'
   type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 16930
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-179-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 23361
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-180-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 24662
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-181-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 40442
+  server: trout-east-6-us.nexorcdn.com
+  port: 59380
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1483,7 +1483,7 @@ proxies:
 - name: '[v3] US-VA-182-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
-  port: 43793
+  port: 24112
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1491,7 +1491,7 @@ proxies:
 - name: '[v3] US-VA-183-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
-  port: 45680
+  port: 40442
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1499,7 +1499,7 @@ proxies:
 - name: '[v3] US-VA-184-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
-  port: 50991
+  port: 45680
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1507,15 +1507,15 @@ proxies:
 - name: '[v3] US-VA-185-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
-  port: 57928
+  port: 50991
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-186-mackerel-7-us-nexorcdn-com'
+- name: '[v3] US-VA-186-trout-east-7-us-nexorcdn-com'
   type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 11670
+  server: trout-east-7-us.nexorcdn.com
+  port: 57928
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1523,7 +1523,7 @@ proxies:
 - name: '[v3] US-VA-187-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
-  port: 13302
+  port: 11670
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1531,7 +1531,7 @@ proxies:
 - name: '[v3] US-VA-188-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
-  port: 26114
+  port: 13302
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1555,7 +1555,7 @@ proxies:
 - name: '[v3] US-VA-191-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
-  port: 33292
+  port: 45450
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1563,7 +1563,7 @@ proxies:
 - name: '[v3] US-VA-192-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
-  port: 39362
+  port: 47892
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1571,15 +1571,15 @@ proxies:
 - name: '[v3] US-VA-193-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
-  port: 45450
+  port: 48218
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-194-mackerel-7-us-nexorcdn-com'
+- name: '[v3] US-VA-194-prime-us-nexorcdn-com'
   type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 47892
+  server: prime-us.nexorcdn.com
+  port: 15884
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1587,7 +1587,7 @@ proxies:
 - name: '[v3] US-VA-195-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
-  port: 12382
+  port: 17444
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1595,7 +1595,7 @@ proxies:
 - name: '[v3] US-VA-196-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
-  port: 17444
+  port: 20312
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1603,7 +1603,7 @@ proxies:
 - name: '[v3] US-VA-197-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
-  port: 20312
+  port: 20454
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1632,18 +1632,18 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-201-trout-east-5-us-nexorcdn-com'
+- name: '[v3] US-VA-201-prime-us-nexorcdn-com'
   type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 25458
+  server: prime-us.nexorcdn.com
+  port: 41238
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-202-trout-east-5-us-nexorcdn-com'
+- name: '[v3] US-VA-202-prime-us-nexorcdn-com'
   type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 30746
+  server: prime-us.nexorcdn.com
+  port: 58274
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1651,7 +1651,7 @@ proxies:
 - name: '[v3] US-VA-203-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 38744
+  port: 20878
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1659,7 +1659,7 @@ proxies:
 - name: '[v3] US-VA-204-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 40866
+  port: 30746
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1667,7 +1667,7 @@ proxies:
 - name: '[v3] US-VA-205-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 42546
+  port: 38744
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1675,7 +1675,7 @@ proxies:
 - name: '[v3] US-VA-206-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 56458
+  port: 42546
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1696,10 +1696,10 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-209-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-209-trout-east-5-us-nexorcdn-com'
   type: http
-  server: trout-east-6-us.nexorcdn.com
-  port: 14386
+  server: trout-east-5-us.nexorcdn.com
+  port: 58916
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1707,7 +1707,7 @@ proxies:
 - name: '[v3] US-VA-210-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
-  port: 17452
+  port: 14273
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1715,7 +1715,7 @@ proxies:
 - name: '[v3] US-VA-211-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
-  port: 24006
+  port: 14386
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1731,7 +1731,7 @@ proxies:
 - name: '[v3] US-VA-213-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
-  port: 36426
+  port: 34884
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1739,15 +1739,15 @@ proxies:
 - name: '[v3] US-VA-214-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
-  port: 59380
+  port: 36426
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-215-trout-east-7-us-nexorcdn-com'
+- name: '[v3] US-VA-215-trout-east-6-us-nexorcdn-com'
   type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 16930
+  server: trout-east-6-us.nexorcdn.com
+  port: 59163
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1755,7 +1755,7 @@ proxies:
 - name: '[v3] US-VA-216-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
-  port: 23361
+  port: 16930
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1763,7 +1763,7 @@ proxies:
 - name: '[v3] US-VA-217-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
-  port: 24112
+  port: 23361
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1771,7 +1771,7 @@ proxies:
 - name: '[v3] US-VA-218-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
-  port: 45680
+  port: 24112
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1779,7 +1779,7 @@ proxies:
 - name: '[v3] US-VA-219-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
-  port: 50991
+  port: 24662
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1787,7 +1787,7 @@ proxies:
 - name: '[v3] US-VA-220-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
-  port: 57928
+  port: 45680
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1795,7 +1795,7 @@ proxies:
 - name: '[v3] US-VA-221-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
-  port: 11670
+  port: 13302
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1803,7 +1803,7 @@ proxies:
 - name: '[v3] US-VA-222-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
-  port: 13302
+  port: 32224
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1811,7 +1811,7 @@ proxies:
 - name: '[v3] US-VA-223-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
-  port: 26114
+  port: 33292
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1819,7 +1819,7 @@ proxies:
 - name: '[v3] US-VA-224-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
-  port: 32034
+  port: 39362
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
@@ -1827,36 +1827,12 @@ proxies:
 - name: '[v3] US-VA-225-mackerel-7-us-nexorcdn-com'
   type: http
   server: mackerel-7-us.nexorcdn.com
-  port: 32224
+  port: 45450
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-226-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 33292
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-227-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 39362
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-228-mackerel-7-us-nexorcdn-com'
-  type: http
-  server: mackerel-7-us.nexorcdn.com
-  port: 48218
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-229-prime-us-nexorcdn-com'
+- name: '[v3] US-VA-226-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
   port: 12382
@@ -1864,7 +1840,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-230-prime-us-nexorcdn-com'
+- name: '[v3] US-VA-227-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
   port: 15884
@@ -1872,15 +1848,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-231-prime-us-nexorcdn-com'
-  type: http
-  server: prime-us.nexorcdn.com
-  port: 17444
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-232-prime-us-nexorcdn-com'
+- name: '[v3] US-VA-228-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
   port: 20312
@@ -1888,15 +1856,15 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-233-prime-us-nexorcdn-com'
+- name: '[v3] US-VA-229-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
-  port: 20454
+  port: 33150
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-234-prime-us-nexorcdn-com'
+- name: '[v3] US-VA-230-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
   port: 35856
@@ -1904,7 +1872,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-235-prime-us-nexorcdn-com'
+- name: '[v3] US-VA-231-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
   port: 36953
@@ -1912,15 +1880,23 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-236-prime-us-nexorcdn-com'
+- name: '[v3] US-VA-232-prime-us-nexorcdn-com'
   type: http
   server: prime-us.nexorcdn.com
-  port: 58274
+  port: 41238
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-237-trout-east-5-us-nexorcdn-com'
+- name: '[v3] US-VA-233-trout-east-5-us-nexorcdn-com'
+  type: http
+  server: trout-east-5-us.nexorcdn.com
+  port: 20878
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-234-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
   port: 25458
@@ -1928,7 +1904,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-238-trout-east-5-us-nexorcdn-com'
+- name: '[v3] US-VA-235-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
   port: 30746
@@ -1936,7 +1912,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-239-trout-east-5-us-nexorcdn-com'
+- name: '[v3] US-VA-236-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
   port: 40866
@@ -1944,7 +1920,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-240-trout-east-5-us-nexorcdn-com'
+- name: '[v3] US-VA-237-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
   port: 42546
@@ -1952,23 +1928,15 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-241-trout-east-5-us-nexorcdn-com'
+- name: '[v3] US-VA-238-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
-  port: 56458
+  port: 58069
   username: ef37886e2aacd6fa622e3de3810299c2
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-242-trout-east-5-us-nexorcdn-com'
-  type: http
-  server: trout-east-5-us.nexorcdn.com
-  port: 58778
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-243-trout-east-5-us-nexorcdn-com'
+- name: '[v3] US-VA-239-trout-east-5-us-nexorcdn-com'
   type: http
   server: trout-east-5-us.nexorcdn.com
   port: 58916
@@ -1976,7 +1944,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-244-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-240-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
   port: 14273
@@ -1984,7 +1952,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-245-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-241-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
   port: 14386
@@ -1992,7 +1960,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-246-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-242-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
   port: 24006
@@ -2000,7 +1968,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-247-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-243-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
   port: 34884
@@ -2008,7 +1976,15 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-248-trout-east-6-us-nexorcdn-com'
+- name: '[v3] US-VA-244-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 36426
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-245-trout-east-6-us-nexorcdn-com'
   type: http
   server: trout-east-6-us.nexorcdn.com
   port: 53914
@@ -2016,7 +1992,23 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-249-trout-east-7-us-nexorcdn-com'
+- name: '[v3] US-VA-246-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 59163
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-247-trout-east-6-us-nexorcdn-com'
+  type: http
+  server: trout-east-6-us.nexorcdn.com
+  port: 59380
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-248-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
   port: 16930
@@ -2024,23 +2016,15 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
+- name: '[v3] US-VA-249-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 24662
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
 - name: '[v3] US-VA-250-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 23361
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-251-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 24112
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-252-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
   port: 28886
@@ -2048,7 +2032,15 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-253-trout-east-7-us-nexorcdn-com'
+- name: '[v3] US-VA-251-trout-east-7-us-nexorcdn-com'
+  type: http
+  server: trout-east-7-us.nexorcdn.com
+  port: 40442
+  username: ef37886e2aacd6fa622e3de3810299c2
+  password: 9jkvAVV-9ufV6IGd
+  tls: true
+  skip-cert-verify: true
+- name: '[v3] US-VA-252-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
   port: 43793
@@ -2056,7 +2048,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-254-trout-east-7-us-nexorcdn-com'
+- name: '[v3] US-VA-253-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
   port: 45680
@@ -2064,15 +2056,7 @@ proxies:
   password: 9jkvAVV-9ufV6IGd
   tls: true
   skip-cert-verify: true
-- name: '[v3] US-VA-255-trout-east-7-us-nexorcdn-com'
-  type: http
-  server: trout-east-7-us.nexorcdn.com
-  port: 50991
-  username: ef37886e2aacd6fa622e3de3810299c2
-  password: 9jkvAVV-9ufV6IGd
-  tls: true
-  skip-cert-verify: true
-- name: '[v3] US-VA-256-trout-east-7-us-nexorcdn-com'
+- name: '[v3] US-VA-254-trout-east-7-us-nexorcdn-com'
   type: http
   server: trout-east-7-us.nexorcdn.com
   port: 57928
@@ -2109,165 +2093,165 @@ proxy-groups:
   - '[v3] US-VA-013-prime-us-nexorcdn-com'
   - '[v3] US-VA-014-prime-us-nexorcdn-com'
   - '[v3] US-VA-015-prime-us-nexorcdn-com'
-  - '[v3] US-VA-016-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-017-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-016-prime-us-nexorcdn-com'
+  - '[v3] US-VA-017-prime-us-nexorcdn-com'
   - '[v3] US-VA-018-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-019-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-020-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-021-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-022-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-023-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-024-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-025-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-026-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-023-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-024-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-025-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-026-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-027-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-028-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-029-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-030-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-031-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-032-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-033-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-034-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-030-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-031-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-032-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-033-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-034-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-035-trout-east-7-us-nexorcdn-com'
   - '[v3] US-VA-036-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-037-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-038-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-039-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-040-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-041-trout-east-7-us-nexorcdn-com'
 - name: ⚡ Bitphox
   type: select
   proxies:
-  - '[v3] US-VA-037-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-038-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-039-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-040-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-041-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-042-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-043-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-044-prime-us-nexorcdn-com'
-  - '[v3] US-VA-045-prime-us-nexorcdn-com'
-  - '[v3] US-VA-046-prime-us-nexorcdn-com'
-  - '[v3] US-VA-047-prime-us-nexorcdn-com'
-  - '[v3] US-VA-048-prime-us-nexorcdn-com'
+  - '[v3] US-VA-044-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-045-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-046-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-047-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-048-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-049-prime-us-nexorcdn-com'
   - '[v3] US-VA-050-prime-us-nexorcdn-com'
   - '[v3] US-VA-051-prime-us-nexorcdn-com'
-  - '[v3] US-VA-052-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-053-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-054-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-055-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-056-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-052-prime-us-nexorcdn-com'
+  - '[v3] US-VA-053-prime-us-nexorcdn-com'
+  - '[v3] US-VA-054-prime-us-nexorcdn-com'
+  - '[v3] US-VA-055-prime-us-nexorcdn-com'
+  - '[v3] US-VA-056-prime-us-nexorcdn-com'
   - '[v3] US-VA-057-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-058-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-059-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-060-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-061-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-062-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-063-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-064-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-065-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-066-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-067-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-068-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-069-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-070-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-071-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-072-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-059-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-060-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-061-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-062-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-063-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-064-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-065-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-066-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-067-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-068-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-069-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-070-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-071-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-072-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-073-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-074-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-075-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-076-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-077-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-078-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-079-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-080-trout-east-7-us-nexorcdn-com'
 - name: 🌐 Freloop
   type: select
   proxies:
-  - '[v3] US-VA-073-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-074-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-075-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-076-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-077-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-078-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-079-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-080-prime-us-nexorcdn-com'
-  - '[v3] US-VA-081-prime-us-nexorcdn-com'
-  - '[v3] US-VA-082-prime-us-nexorcdn-com'
-  - '[v3] US-VA-083-prime-us-nexorcdn-com'
-  - '[v3] US-VA-084-prime-us-nexorcdn-com'
-  - '[v3] US-VA-085-prime-us-nexorcdn-com'
-  - '[v3] US-VA-086-prime-us-nexorcdn-com'
-  - '[v3] US-VA-087-prime-us-nexorcdn-com'
-  - '[v3] US-VA-088-prime-us-nexorcdn-com'
-  - '[v3] US-VA-089-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-090-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-091-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-092-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-093-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-094-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-081-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-082-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-083-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-084-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-085-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-086-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-087-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-088-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-089-prime-us-nexorcdn-com'
+  - '[v3] US-VA-090-prime-us-nexorcdn-com'
+  - '[v3] US-VA-091-prime-us-nexorcdn-com'
+  - '[v3] US-VA-092-prime-us-nexorcdn-com'
+  - '[v3] US-VA-093-prime-us-nexorcdn-com'
+  - '[v3] US-VA-094-prime-us-nexorcdn-com'
   - '[v3] US-VA-095-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-096-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-097-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-098-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-099-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-100-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-101-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-102-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-098-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-099-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-100-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-101-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-102-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-103-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-104-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-105-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-106-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-107-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-108-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-109-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-106-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-107-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-108-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-109-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-110-trout-east-7-us-nexorcdn-com'
   - '[v3] US-VA-111-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-112-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-113-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-114-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-115-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-116-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-117-trout-east-7-us-nexorcdn-com'
 - name: 💎 Hibchr
   type: select
   proxies:
-  - '[v3] US-VA-112-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-113-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-114-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-115-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-116-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-117-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-118-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-119-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-120-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-121-prime-us-nexorcdn-com'
-  - '[v3] US-VA-122-prime-us-nexorcdn-com'
-  - '[v3] US-VA-123-prime-us-nexorcdn-com'
-  - '[v3] US-VA-124-prime-us-nexorcdn-com'
-  - '[v3] US-VA-125-prime-us-nexorcdn-com'
-  - '[v3] US-VA-126-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-127-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-128-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-129-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-130-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-131-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-132-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-133-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-134-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-135-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-136-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-137-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-138-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-139-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-121-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-122-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-123-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-124-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-125-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-126-prime-us-nexorcdn-com'
+  - '[v3] US-VA-127-prime-us-nexorcdn-com'
+  - '[v3] US-VA-128-prime-us-nexorcdn-com'
+  - '[v3] US-VA-129-prime-us-nexorcdn-com'
+  - '[v3] US-VA-130-prime-us-nexorcdn-com'
+  - '[v3] US-VA-131-prime-us-nexorcdn-com'
+  - '[v3] US-VA-132-prime-us-nexorcdn-com'
+  - '[v3] US-VA-133-prime-us-nexorcdn-com'
+  - '[v3] US-VA-134-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-135-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-136-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-137-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-138-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-139-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-140-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-141-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-142-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-143-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-144-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-145-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-146-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-147-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-148-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-141-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-142-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-143-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-144-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-145-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-146-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-147-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-148-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-149-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-150-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-151-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-152-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-153-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-154-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-155-trout-east-7-us-nexorcdn-com'
 - name: 🛰️ Hisball
   type: select
   proxies:
-  - '[v3] US-VA-150-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-151-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-152-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-153-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-154-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-155-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-156-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-157-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-158-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-159-prime-us-nexorcdn-com'
-  - '[v3] US-VA-160-prime-us-nexorcdn-com'
-  - '[v3] US-VA-161-prime-us-nexorcdn-com'
-  - '[v3] US-VA-162-prime-us-nexorcdn-com'
+  - '[v3] US-VA-159-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-160-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-161-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-162-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-163-prime-us-nexorcdn-com'
   - '[v3] US-VA-164-prime-us-nexorcdn-com'
   - '[v3] US-VA-165-prime-us-nexorcdn-com'
@@ -2276,25 +2260,25 @@ proxy-groups:
   - '[v3] US-VA-168-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-169-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-170-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-171-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-172-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-173-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-171-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-172-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-173-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-174-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-175-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-176-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-177-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-178-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-179-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-180-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-181-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-178-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-179-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-180-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-181-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-182-trout-east-7-us-nexorcdn-com'
   - '[v3] US-VA-183-trout-east-7-us-nexorcdn-com'
   - '[v3] US-VA-184-trout-east-7-us-nexorcdn-com'
   - '[v3] US-VA-185-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-186-trout-east-7-us-nexorcdn-com'
 - name: 🚀 Tronlit
   type: select
   proxies:
-  - '[v3] US-VA-186-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-187-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-188-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-189-mackerel-7-us-nexorcdn-com'
@@ -2302,28 +2286,28 @@ proxy-groups:
   - '[v3] US-VA-191-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-192-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-193-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-194-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-194-prime-us-nexorcdn-com'
   - '[v3] US-VA-195-prime-us-nexorcdn-com'
   - '[v3] US-VA-196-prime-us-nexorcdn-com'
   - '[v3] US-VA-197-prime-us-nexorcdn-com'
   - '[v3] US-VA-198-prime-us-nexorcdn-com'
   - '[v3] US-VA-199-prime-us-nexorcdn-com'
   - '[v3] US-VA-200-prime-us-nexorcdn-com'
-  - '[v3] US-VA-201-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-202-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-201-prime-us-nexorcdn-com'
+  - '[v3] US-VA-202-prime-us-nexorcdn-com'
   - '[v3] US-VA-203-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-204-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-205-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-206-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-207-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-208-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-209-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-209-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-210-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-211-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-212-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-213-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-214-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-215-trout-east-7-us-nexorcdn-com'
+  - '[v3] US-VA-215-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-216-trout-east-7-us-nexorcdn-com'
   - '[v3] US-VA-217-trout-east-7-us-nexorcdn-com'
   - '[v3] US-VA-218-trout-east-7-us-nexorcdn-com'
@@ -2337,37 +2321,35 @@ proxy-groups:
   - '[v3] US-VA-223-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-224-mackerel-7-us-nexorcdn-com'
   - '[v3] US-VA-225-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-226-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-227-mackerel-7-us-nexorcdn-com'
-  - '[v3] US-VA-228-mackerel-7-us-nexorcdn-com'
+  - '[v3] US-VA-226-prime-us-nexorcdn-com'
+  - '[v3] US-VA-227-prime-us-nexorcdn-com'
+  - '[v3] US-VA-228-prime-us-nexorcdn-com'
   - '[v3] US-VA-229-prime-us-nexorcdn-com'
   - '[v3] US-VA-230-prime-us-nexorcdn-com'
   - '[v3] US-VA-231-prime-us-nexorcdn-com'
   - '[v3] US-VA-232-prime-us-nexorcdn-com'
-  - '[v3] US-VA-233-prime-us-nexorcdn-com'
-  - '[v3] US-VA-234-prime-us-nexorcdn-com'
-  - '[v3] US-VA-235-prime-us-nexorcdn-com'
-  - '[v3] US-VA-236-prime-us-nexorcdn-com'
+  - '[v3] US-VA-233-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-234-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-235-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-236-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-237-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-238-trout-east-5-us-nexorcdn-com'
   - '[v3] US-VA-239-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-240-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-241-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-242-trout-east-5-us-nexorcdn-com'
-  - '[v3] US-VA-243-trout-east-5-us-nexorcdn-com'
+  - '[v3] US-VA-240-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-241-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-242-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-243-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-244-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-245-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-246-trout-east-6-us-nexorcdn-com'
   - '[v3] US-VA-247-trout-east-6-us-nexorcdn-com'
-  - '[v3] US-VA-248-trout-east-6-us-nexorcdn-com'
+  - '[v3] US-VA-248-trout-east-7-us-nexorcdn-com'
   - '[v3] US-VA-249-trout-east-7-us-nexorcdn-com'
   - '[v3] US-VA-250-trout-east-7-us-nexorcdn-com'
   - '[v3] US-VA-251-trout-east-7-us-nexorcdn-com'
   - '[v3] US-VA-252-trout-east-7-us-nexorcdn-com'
   - '[v3] US-VA-253-trout-east-7-us-nexorcdn-com'
   - '[v3] US-VA-254-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-255-trout-east-7-us-nexorcdn-com'
-  - '[v3] US-VA-256-trout-east-7-us-nexorcdn-com'
 - name: 🇮🇷 Iran Direct
   type: select
   proxies:
